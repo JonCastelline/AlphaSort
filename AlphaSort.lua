@@ -500,8 +500,7 @@ end)
 -- ======================================================
 
 local function check_autosort()
-    log('Reminder: For best results, ensure in-game /autosort is OFF.')
-    log('You can type "/autosort off" to disable it.')
+    log('Reminder: For best results, ensure in-game auto sort is OFF.')
 end
 
 windower.register_event('load', check_autosort)
